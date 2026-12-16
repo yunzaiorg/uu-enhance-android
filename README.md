@@ -17,6 +17,12 @@
 
 </div>
 
+> **建立p2p之后你管的找吗你**
+>
+> **现已对uu远程项目组好感度降低为负**
+>
+> ![UU远程项目组沟通记录](docs/uu-notice.jpg)
+
 UU远程（`com.netease.uuremote`）的本地会员能力解锁模块：LSPosed 模块 + LSPatch 独立运行版，全部由 GitHub Actions 自动构建发布。
 
 - 源码：<https://github.com/MiaM1ku/uu-enhance-android>
